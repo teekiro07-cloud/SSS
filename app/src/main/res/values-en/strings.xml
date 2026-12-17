@@ -1,0 +1,329 @@
+<resources>
+    <string name="app_name">Yaseen Library Print</string>
+    <string name="app_full_title">Yaseen Library Print</string>
+    <string name="app_subtitle_en">مكتبة ياسين للطباعة</string>
+    <string name="splash_tagline">Reliable Local &amp; Network Printing Management</string>
+
+    <!-- Navigation & Common -->
+    <string name="nav_home">Home</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_printers">Printers</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="search">Search</string>
+    <string name="all">All</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="not_available">Not available</string>
+    <string name="unverified">Unverified</string>
+    <string name="verified">Verified</string>
+    <string name="optional">Optional</string>
+
+    <!-- Home Screen -->
+    <string name="home_system_status_title">Print System Readiness</string>
+    <string name="home_print_framework_ready">Android Print Service available</string>
+    <string name="home_print_framework_unavailable">Android Print Service unavailable</string>
+    <string name="home_wifi_connected">Local Network (Wi-Fi / LAN) connected</string>
+    <string name="home_wifi_disconnected">Not connected to local network (required for network printers)</string>
+    <string name="home_offline_badge">100% Local Offline Mode</string>
+    <string name="home_saved_printers_count">Saved Printers</string>
+    <string name="home_print_jobs_count">Print Jobs</string>
+    <string name="home_default_printer">Default Printer</string>
+    <string name="home_no_default_printer">No default printer assigned</string>
+    <string name="home_no_default_printer_hint">Discover or manually add a printer to set a default, or print directly via Android Print Framework.</string>
+    <string name="home_shortcuts">Quick Actions</string>
+    <string name="home_recent_jobs">Recent Print Jobs</string>
+    <string name="home_no_recent_jobs">No print jobs recorded yet</string>
+    <string name="home_test_now">Test Now</string>
+    <string name="shortcut_discover">Discover Printers</string>
+    <string name="shortcut_files_print">Files &amp; Print</string>
+    <string name="shortcut_saved_printers">Saved Printers</string>
+    <string name="shortcut_add_printer">Add Printer</string>
+    <string name="shortcut_history">Print History</string>
+    <string name="shortcut_settings">Settings</string>
+    <string name="shortcut_diagnostics">Help &amp; Diagnostics</string>
+
+    <!-- Files & Print Screen -->
+    <string name="files_title">Files &amp; Print</string>
+    <string name="files_pick_documents">Pick Files (PDF or Images)</string>
+    <string name="files_pick_images">Pick Images (Photo Picker)</string>
+    <string name="files_supported_formats">Supported formats: PDF, JPG, JPEG, PNG, WEBP</string>
+    <string name="files_empty_title">No files selected yet</string>
+    <string name="files_empty_desc">Choose a PDF document or image via the official Android picker to preview and print locally without uploading anything.</string>
+    <string name="files_selected_list">Selected Files (%1$d)</string>
+    <string name="files_preview">Preview</string>
+    <string name="files_replace">Replace</string>
+    <string name="files_remove_from_job">Remove from Job</string>
+    <string name="files_info">File Info</string>
+    <string name="files_remove_note">Removing a file from the job does not delete the original file from your phone.</string>
+    <string name="files_valid">Valid and readable</string>
+    <string name="files_pages_count">%1$d pages</string>
+    <string name="files_dimensions">%1$d × %2$d px</string>
+    <string name="files_print_path_section">Print Path</string>
+    <string name="path_android_framework">Android Print Framework (System)</string>
+    <string name="path_android_framework_desc">Uses installed Android Print Services (Default Print Service, Mopria, or manufacturer service).</string>
+    <string name="path_direct_ipp">Direct Network Printing (IPP / IPPS)</string>
+    <string name="path_direct_ipp_desc">Sends document directly over IPP/IPPS after verifying printer format and capability support.</string>
+    <string name="files_target_printer">Target Printer</string>
+    <string name="files_select_printer">Select a saved printer</string>
+    <string name="files_no_ipp_printers">No IPP/IPPS printers saved. Discover or add one manually first.</string>
+    <string name="files_print_settings">Print Settings</string>
+    <string name="files_review_and_print">Review &amp; Send Print Job</string>
+    <string name="files_job_summary_title">Print Job Summary</string>
+    <string name="files_confirm_send">Confirm &amp; Send Job</string>
+    <string name="files_multi_image_note">Multiple files sent via IPP are queued sequentially; via Android Print Framework you can print each or composite images.</string>
+    <string name="files_format_not_accepted_by_printer">File format (%1$s) is not listed in printer supported formats (%2$s). Refresh capabilities or use Android Print Framework.</string>
+    <string name="files_webp_conversion_notice">WEBP images are converted locally to PNG/PDF if the printer does not accept WEBP directly.</string>
+
+    <!-- Document Preview Screen -->
+    <string name="preview_title">Document Preview</string>
+    <string name="preview_page_indicator">Page %1$d of %2$d</string>
+    <string name="preview_prev_page">Previous</string>
+    <string name="preview_next_page">Next</string>
+    <string name="preview_jump_to_page">Go to Page</string>
+    <string name="preview_page_number_hint">Enter page number (1 - %1$d)</string>
+    <string name="preview_fit_width">Fit Width</string>
+    <string name="preview_reset_zoom">Reset Zoom</string>
+    <string name="preview_rotate_90">Rotate 90°</string>
+    <string name="preview_rotation_note">Preview rotation is visual only and never modifies the original file.</string>
+    <string name="preview_disclaimer">Note: Preview is an approximation; final printed output depends on the print service, printer, and applied settings.</string>
+    <string name="preview_loading">Rendering preview...</string>
+    <string name="preview_image_dimensions">Dimensions: %1$d × %2$d px</string>
+
+    <!-- Discover Printers Screen -->
+    <string name="discover_title">Discover Printers</string>
+    <string name="discover_start">Start Search</string>
+    <string name="discover_stop">Stop Search</string>
+    <string name="discover_rescan">Rescan</string>
+    <string name="discover_status_idle">Tap "Start Search" to discover print services advertised on your local network (DNS-SD / NSD).</string>
+    <string name="discover_status_searching">Searching for print services (IPP, IPPS, PDL) on local network...</string>
+    <string name="discover_status_found">Discovered %1$d service(s). Discovery alone does not confirm print readiness until tested.</string>
+    <string name="discover_status_empty">Search finished with no mDNS print services found on this network.</string>
+    <string name="discover_status_no_network">Cannot search: Device is not connected to Wi-Fi or local LAN.</string>
+    <string name="discover_status_failed">Discovery failed: %1$s</string>
+    <string name="discover_service_name">Service Name</string>
+    <string name="discover_printer_name">Printer Name</string>
+    <string name="discover_host">Host</string>
+    <string name="discover_ip">IP Address</string>
+    <string name="discover_port">Port</string>
+    <string name="discover_service_type">Service Type</string>
+    <string name="discover_protocol">Advertised Protocol</string>
+    <string name="discover_time">Discovered At</string>
+    <string name="discover_source">Source</string>
+    <string name="discover_test_connection">Test Connection</string>
+    <string name="discover_save_printer">Save Printer</string>
+    <string name="discover_saved_badge">Saved</string>
+    <string name="discover_raw_unsupported_notice">Notice: PDL/RAW (port 9100) is not supported for direct PDF/image printing in this app; use IPP/IPPS or Android Print Service.</string>
+    <string name="discover_note_banner">Discovering a network service does not guarantee the printer is ready or has paper/toner.</string>
+
+    <!-- Saved Printers Screen -->
+    <string name="printers_title">Saved Printers</string>
+    <string name="printers_add_manual">Add Manually</string>
+    <string name="printers_discover">Auto Discover</string>
+    <string name="printers_empty_title">No saved printers</string>
+    <string name="printers_empty_desc">Discover printers on your local network or add one manually by IP. Saved printers persist even when temporarily offline.</string>
+    <string name="printers_default_badge">Default</string>
+    <string name="printers_set_default">Set as Default</string>
+    <string name="printers_retest">Re-test Connection</string>
+    <string name="printers_details">Details</string>
+    <string name="printers_delete_confirm_title">Delete Printer</string>
+    <string name="printers_delete_confirm_msg">Remove "%1$s" from your saved printers?</string>
+    <string name="printers_last_verified">Last check: %1$s</string>
+    <string name="printers_never_tested">Connection never tested</string>
+
+    <!-- Connection Statuses -->
+    <string name="conn_not_tested">Not tested</string>
+    <string name="conn_testing">Testing...</string>
+    <string name="conn_service_verified">Print service verified</string>
+    <string name="conn_host_only">Host reachable only (print service unverified)</string>
+    <string name="conn_unreachable">Unreachable</string>
+    <string name="conn_timeout">Connection timed out</string>
+    <string name="conn_protocol_unsupported">Protocol unsupported for direct printing</string>
+    <string name="conn_auth_required">HTTP Authentication required</string>
+
+    <!-- Add / Edit Printer Manually -->
+    <string name="add_printer_title">Add Printer Manually</string>
+    <string name="edit_printer_title">Edit Printer</string>
+    <string name="field_printer_name">Printer Name *</string>
+    <string name="field_host">IP Address or Hostname *</string>
+    <string name="field_port">Port *</string>
+    <string name="field_protocol">Protocol</string>
+    <string name="field_resource_path">Resource Path (URI Path)</string>
+    <string name="field_manufacturer">Manufacturer (Optional)</string>
+    <string name="field_model">Model (Optional)</string>
+    <string name="field_auth_username">Auth Username (Optional, for test session)</string>
+    <string name="field_auth_password">Auth Password (Optional, encrypted locally if saved)</string>
+    <string name="test_connection_btn">Test Real Connection</string>
+    <string name="save_printer_btn">Save Printer</string>
+    <string name="validation_name_required">Please enter a printer name</string>
+    <string name="validation_host_invalid">Please enter a valid IP address or hostname</string>
+    <string name="validation_port_invalid">Port must be between 1 and 65535</string>
+    <string name="raw_socket_warning">Warning: RAW port (9100) only performs TCP reachability tests and cannot print PDF/images directly without a verified PDL converter.</string>
+    <string name="test_result_title">Live Connection Test Result</string>
+    <string name="test_step_host">1. Host Reachability</string>
+    <string name="test_step_service">2. Print Service Response</string>
+    <string name="test_step_ready">3. Print Path Readiness</string>
+
+    <!-- Printer Details -->
+    <string name="printer_details_title">Printer Details</string>
+    <string name="printer_info_section">General Information</string>
+    <string name="printer_network_section">Network &amp; Protocol</string>
+    <string name="printer_connection_section">Verified Connection Status</string>
+    <string name="printer_capabilities_section">Live Queried Service Capabilities</string>
+    <string name="printer_refresh_caps">Query Capabilities from Printer (IPP)</string>
+    <string name="printer_no_caps_yet">No capabilities queried from service yet. Tap "Query Capabilities" while on the local network to read real attributes.</string>
+    <string name="printer_added_date">Date Added</string>
+    <string name="printer_last_success">Last Successful Connection</string>
+    <string name="printer_supported_formats">Supported Document Formats</string>
+    <string name="printer_supported_media">Supported Paper Sizes</string>
+    <string name="printer_color_support">Color Support</string>
+    <string name="printer_duplex_support">Duplex Printing</string>
+    <string name="printer_trays_support">Reported Paper Trays</string>
+    <string name="printer_hardware_state">Printer State (from Service)</string>
+    <string name="printer_markers">Supplies / Toner (if reported)</string>
+    <string name="printer_print_with_this">Print with this Printer</string>
+
+    <!-- Print Settings -->
+    <string name="print_settings_title">Print Settings</string>
+    <string name="settings_scope_global">Global Default Settings</string>
+    <string name="settings_scope_printer">Settings for Printer: %1$s</string>
+    <string name="setting_paper_size">Paper Size</string>
+    <string name="setting_orientation">Page Orientation</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+    <string name="setting_color_mode">Color Mode</string>
+    <string name="color_color">Color</string>
+    <string name="color_monochrome">Grayscale / Black &amp; White</string>
+    <string name="setting_copies">Copies</string>
+    <string name="setting_page_range">Page Range</string>
+    <string name="range_all">All Pages</string>
+    <string name="range_single">Single Page</string>
+    <string name="range_custom">Custom Range</string>
+    <string name="range_custom_hint">e.g. 1-3, 5</string>
+    <string name="range_invalid">Invalid page range or exceeds document page count (%1$d)</string>
+    <string name="setting_duplex">Two-Sided (Duplex)</string>
+    <string name="duplex_none">Off (One-sided)</string>
+    <string name="duplex_long_edge">Flip on Long Edge</string>
+    <string name="duplex_short_edge">Flip on Short Edge</string>
+    <string name="setting_tray">Paper Tray</string>
+    <string name="tray_auto">Auto (Service Default)</string>
+    <string name="setting_quality">Print Quality</string>
+    <string name="quality_draft">Draft</string>
+    <string name="quality_normal">Normal</string>
+    <string name="quality_high">High</string>
+    <string name="setting_reset_defaults">Reset to Defaults</string>
+    <string name="settings_path_difference_note">Note: Android Print Framework settings are managed by the system and selected print service and may differ from direct IPP/IPPS options.</string>
+    <string name="settings_verified_only_note">Specific trays and capabilities appear only when actually reported by the printer service.</string>
+
+    <!-- Print Job Tracking -->
+    <string name="job_tracking_title">Print Job Tracking</string>
+    <string name="job_status_created">Job Created</string>
+    <string name="job_status_pending">Waiting to Send</string>
+    <string name="job_status_sending">Sending</string>
+    <string name="job_status_accepted">Accepted by Print Service</string>
+    <string name="job_status_processing">Processing (per available info)</string>
+    <string name="job_status_completed">Completed (per service confirmation)</string>
+    <string name="job_status_failed">Failed</string>
+    <string name="job_status_cancelled">Cancelled</string>
+    <string name="job_status_unknown">Final Status Unknown</string>
+    <string name="job_honesty_accepted">The print service received and accepted the job, which does not confirm physical paper output yet.</string>
+    <string name="job_honesty_completed">The print service reported the job completed. Physical paper exit still depends on the hardware state.</string>
+    <string name="job_honesty_unknown">The print service did not provide final confirmation for querying.</string>
+    <string name="job_refresh_status">Refresh Status from Service</string>
+    <string name="job_cancel_btn">Cancel Job</string>
+    <string name="job_external_id">Service Job ID</string>
+    <string name="job_error_details">Error Details</string>
+
+    <!-- Print History -->
+    <string name="history_title">Print History</string>
+    <string name="history_search_hint">Search by file name...</string>
+    <string name="history_filter_status">Status</string>
+    <string name="history_filter_printer">Printer</string>
+    <string name="history_filter_date">Date Range</string>
+    <string name="date_all">All Time</string>
+    <string name="date_today">Today</string>
+    <string name="date_7_days">Last 7 Days</string>
+    <string name="date_30_days">Last 30 Days</string>
+    <string name="history_empty">No matching print history records</string>
+    <string name="history_clear_all">Clear History</string>
+    <string name="history_clear_confirm_title">Clear All Print History</string>
+    <string name="history_clear_confirm_msg">This will permanently delete all saved print job records. Your original files and saved printers are unaffected.</string>
+    <string name="history_delete_item_msg">Delete this print history record?</string>
+    <string name="history_job_details">Job Details</string>
+
+    <!-- General Settings -->
+    <string name="settings_title">General Settings</string>
+    <string name="settings_language">App Language</string>
+    <string name="lang_arabic">العربية (Default - RTL)</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">Automatic (System)</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="settings_print_defaults">Global Print Defaults</string>
+    <string name="settings_storage_backup">Storage &amp; Local Backup</string>
+    <string name="settings_help_diagnostics">Help &amp; Diagnostics</string>
+    <string name="settings_about">About App</string>
+
+    <!-- Storage & Local Backup -->
+    <string name="storage_title">Storage &amp; Local Backup</string>
+    <string name="storage_usage_section">Local Storage Usage</string>
+    <string name="storage_temp_cache">Temporary Files Size</string>
+    <string name="storage_db_size">Database Size</string>
+    <string name="storage_clear_cache">Clear Temporary Cache</string>
+    <string name="storage_clear_logs">Clear Diagnostic Logs</string>
+    <string name="storage_backup_section">Local Backup &amp; Restore (JSON)</string>
+    <string name="storage_backup_desc">Export saved printers, app settings, and print history to a local JSON file. Documents and passwords are never included.</string>
+    <string name="storage_export_btn">Export Backup</string>
+    <string name="storage_restore_btn">Restore Backup</string>
+    <string name="storage_export_success">Backup exported successfully</string>
+    <string name="storage_restore_success">Restored %1$d printer(s) and %2$d job record(s)</string>
+    <string name="storage_cache_cleared">Temporary cache cleared</string>
+
+    <!-- About App -->
+    <string name="about_title">About App</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_privacy_title">Privacy &amp; Offline Operation</string>
+    <string name="about_privacy_body">Yaseen Library Print operates 100% locally. No documents, images, or logs are ever uploaded to external servers, and no account or login is required.</string>
+    <string name="about_protocols_title">Supported Print Paths</string>
+    <string name="about_protocols_supported">• Native Android Print Framework (PrintManager): Full support for PDF and images via installed system print services.\n• Direct IPP (1.1 / 2.0) &amp; IPPS: Full binary protocol implementation with capability probing and TLS certificate verification.</string>
+    <string name="about_protocols_unsupported">• RAW Socket (port 9100): Not supported for direct PDF/image printing in this release because it requires printer-specific PDL conversion; available for TCP reachability testing only.</string>
+
+    <!-- Help & Diagnostics -->
+    <string name="diagnostics_title">Help &amp; Diagnostics</string>
+    <string name="diagnostics_live_checks">Live System Checks</string>
+    <string name="diagnostics_utax_title">Compatibility Guide: UTAX TA 2506ci</string>
+    <string name="diagnostics_utax_body">• Ensure phone and printer are on the same Wi-Fi / LAN subnet.\n• UTAX / Kyocera MFPs typically advertise _ipp._tcp and _ipps._tcp on port 631 (/ipp/print), and also work via Kyocera Print Service, Default Print Service, or Mopria.\n• The app never assumes A5, duplex, or tray support upfront; tap "Query Capabilities (IPP)" in Printer Details to inspect live reported capabilities.</string>
+    <string name="diagnostics_logs_title">Technical Diagnostic Logs (%1$d)</string>
+    <string name="diagnostics_export_logs">Export Diagnostics Report</string>
+    <string name="diagnostics_no_logs">No diagnostic logs recorded yet.</string>
+
+    <!-- Errors -->
+    <string name="err_file_access">Cannot access file. It may have been moved, deleted, or access was revoked.</string>
+    <string name="err_unsupported_format">Unsupported file format. Supported: PDF, JPG, JPEG, PNG, WEBP.</string>
+    <string name="err_file_corrupt">The file is corrupted or unreadable.</string>
+    <string name="err_load_doc">Failed to load document.</string>
+    <string name="err_preview_failed">Unable to render preview.</string>
+    <string name="err_no_printers_found">No printers discovered.</string>
+    <string name="err_nsd_failed">Unable to discover network services.</string>
+    <string name="err_printer_connect">Failed to connect to printer.</string>
+    <string name="err_timeout">Connection timed out.</string>
+    <string name="err_protocol_unsupported">Protocol not supported.</string>
+    <string name="err_format_rejected">Document format is not accepted by the printer.</string>
+    <string name="err_print_service_missing">Print service is not installed or unavailable.</string>
+    <string name="err_send_job">Failed to send print job.</string>
+    <string name="err_user_cancelled">Print job cancelled by user.</string>
+    <string name="err_unknown_status">Unable to determine final job status.</string>
+    <string name="err_save_data">Failed to save data locally.</string>
+    <string name="err_insufficient_storage">Insufficient local storage space.</string>
+</resources>

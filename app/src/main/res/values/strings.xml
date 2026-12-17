@@ -1,0 +1,329 @@
+<resources>
+    <string name="app_name">مكتبة ياسين</string>
+    <string name="app_full_title">مكتبة ياسين للطباعة</string>
+    <string name="app_subtitle_en">Yaseen Library Print</string>
+    <string name="splash_tagline">إدارة الطباعة المحلية والشبكية بدقة وموثوقية</string>
+
+    <!-- Navigation & Common -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_files">الملفات</string>
+    <string name="nav_printers">الطابعات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="refresh">تحديث</string>
+    <string name="search">بحث</string>
+    <string name="all">الكل</string>
+    <string name="ok">موافق</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="not_available">غير متاح</string>
+    <string name="unverified">غير متحقق</string>
+    <string name="verified">متحقق</string>
+    <string name="optional">اختياري</string>
+
+    <!-- Home Screen -->
+    <string name="home_system_status_title">جاهزية نظام الطباعة</string>
+    <string name="home_print_framework_ready">خدمة طباعة Android متاحة</string>
+    <string name="home_print_framework_unavailable">خدمة طباعة Android غير متوفرة</string>
+    <string name="home_wifi_connected">الشبكة المحلية (Wi-Fi / LAN) متصلة</string>
+    <string name="home_wifi_disconnected">غير متصل بشبكة محلية (مطلوبة لطابعات الشبكة)</string>
+    <string name="home_offline_badge">تشغيل محلي بالكامل</string>
+    <string name="home_saved_printers_count">الطابعات المحفوظة</string>
+    <string name="home_print_jobs_count">مهام الطباعة</string>
+    <string name="home_default_printer">الطابعة الافتراضية</string>
+    <string name="home_no_default_printer">لم يتم تعيين طابعة افتراضية بعد</string>
+    <string name="home_no_default_printer_hint">أضف طابعة يدويًا أو ابحث على الشبكة لتعيينها افتراضيًا، أو استخدم مسار طباعة Android مباشرة.</string>
+    <string name="home_shortcuts">الوظائف الرئيسية</string>
+    <string name="home_recent_jobs">آخر عمليات الطباعة</string>
+    <string name="home_no_recent_jobs">لا توجد عمليات طباعة مسجلة حتى الآن</string>
+    <string name="home_test_now">فحص الآن</string>
+    <string name="shortcut_discover">البحث عن طابعات</string>
+    <string name="shortcut_files_print">الملفات والطباعة</string>
+    <string name="shortcut_saved_printers">الطابعات المحفوظة</string>
+    <string name="shortcut_add_printer">إضافة طابعة</string>
+    <string name="shortcut_history">سجل الطباعة</string>
+    <string name="shortcut_settings">الإعدادات</string>
+    <string name="shortcut_diagnostics">المساعدة والتشخيص</string>
+
+    <!-- Files & Print Screen -->
+    <string name="files_title">الملفات والطباعة</string>
+    <string name="files_pick_documents">اختيار ملفات (PDF أو صور)</string>
+    <string name="files_pick_images">اختيار صور (منتقي الصور)</string>
+    <string name="files_supported_formats">الصيغ المدعومة: PDF, JPG, JPEG, PNG, WEBP</string>
+    <string name="files_empty_title">لم يتم اختيار ملفات بعد</string>
+    <string name="files_empty_desc">اختر مستند PDF أو صورة من جهازك عبر منتقي النظام الرسمي للمعاينة والطباعة دون رفع أي ملفات خارجيًا.</string>
+    <string name="files_selected_list">الملفات المختارة (%1$d)</string>
+    <string name="files_preview">معاينة</string>
+    <string name="files_replace">استبدال</string>
+    <string name="files_remove_from_job">إزالة من المهمة</string>
+    <string name="files_info">معلومات الملف</string>
+    <string name="files_remove_note">إزالة الملف من المهمة لا تحذف الملف الأصلي من هاتفك.</string>
+    <string name="files_valid">ملف صالح وجاهز</string>
+    <string name="files_pages_count">%1$d صفحة</string>
+    <string name="files_dimensions">%1$d × %2$d بكسل</string>
+    <string name="files_print_path_section">مسار الطباعة</string>
+    <string name="path_android_framework">إطار طباعة Android (النظام)</string>
+    <string name="path_android_framework_desc">يستخدم خدمات الطباعة المثبتة على النظام (مثل خدمة الطباعة الافتراضية أو Mopria أو خدمة الشركة المصنعة).</string>
+    <string name="path_direct_ipp">الطباعة الشبكية المباشرة (IPP / IPPS)</string>
+    <string name="path_direct_ipp_desc">يرسل المستند مباشرة عبر بروتوكول IPP/IPPS بعد التحقق من دعم الطابعة للصيغة والإعدادات.</string>
+    <string name="files_target_printer">الطابعة المستهدفة</string>
+    <string name="files_select_printer">اختر طابعة محفوظة</string>
+    <string name="files_no_ipp_printers">لا توجد طابعات IPP/IPPS محفوظة. يمكنك البحث عن طابعات أو إضافتها يدويًا.</string>
+    <string name="files_print_settings">إعدادات الطباعة</string>
+    <string name="files_review_and_print">مراجعة وإرسال الطباعة</string>
+    <string name="files_job_summary_title">ملخص مهمة الطباعة</string>
+    <string name="files_confirm_send">تأكيد وإرسال المهمة</string>
+    <string name="files_multi_image_note">عند إرسال عدة ملفات عبر IPP يتم إرسالها كمهام متتابعة؛ وعبر النظام يمكنك طباعة كل ملف أو دمجه.</string>
+    <string name="files_format_not_accepted_by_printer">تنسيق الملف (%1$s) غير مدعوم حسب خصائص الطابعة المسجلة (%2$s). حدّث خصائص الطابعة أو استخدم مسار Android.</string>
+    <string name="files_webp_conversion_notice">ملف WEBP سيتم تحويله محليًا إلى PNG/PDF إذا كانت الطابعة لا تدعم WEBP مباشرة.</string>
+
+    <!-- Document Preview Screen -->
+    <string name="preview_title">معاينة المستند</string>
+    <string name="preview_page_indicator">صفحة %1$d من %2$d</string>
+    <string name="preview_prev_page">السابقة</string>
+    <string name="preview_next_page">التالية</string>
+    <string name="preview_jump_to_page">الانتقال إلى صفحة</string>
+    <string name="preview_page_number_hint">أدخل رقم الصفحة (1 - %1$d)</string>
+    <string name="preview_fit_width">ملاءمة العرض</string>
+    <string name="preview_reset_zoom">إعادة الضبط</string>
+    <string name="preview_rotate_90">تدوير 90°</string>
+    <string name="preview_rotation_note">تدوير المعاينة للعرض فقط ولا يعدّل الملف الأصلي.</string>
+    <string name="preview_disclaimer">ملاحظة: المعاينة تقريبية فقط؛ قد تختلف النتيجة المطبوعة الفعلية بحسب خدمة الطباعة ونوع الطابعة وإعداداتها.</string>
+    <string name="preview_loading">جاري تجهيز المعاينة...</string>
+    <string name="preview_image_dimensions">الأبعاد: %1$d × %2$d بكسل</string>
+
+    <!-- Discover Printers Screen -->
+    <string name="discover_title">البحث عن الطابعات</string>
+    <string name="discover_start">بدء البحث</string>
+    <string name="discover_stop">إيقاف البحث</string>
+    <string name="discover_rescan">إعادة البحث</string>
+    <string name="discover_status_idle">اضغط على "بدء البحث" لاكتشاف خدمات الطباعة المعلنة على شبكتك المحلية (DNS-SD / NSD).</string>
+    <string name="discover_status_searching">جاري البحث عن خدمات الطباعة (IPP, IPPS, PDL) على الشبكة المحلية...</string>
+    <string name="discover_status_found">تم اكتشاف %1$d خدمة طباعة. الاكتشاف لا يعني الجاهزية قبل اختبار الاتصال.</string>
+    <string name="discover_status_empty">انتهى البحث دون العثور على طابعات معلنة عبر mDNS على هذه الشبكة.</string>
+    <string name="discover_status_no_network">تعذر البحث: الجهاز غير متصل بشبكة Wi-Fi أو شبكة محلية.</string>
+    <string name="discover_status_failed">فشل اكتشاف الخدمات: %1$s</string>
+    <string name="discover_service_name">اسم الخدمة</string>
+    <string name="discover_printer_name">اسم الطابعة</string>
+    <string name="discover_host">المضيف</string>
+    <string name="discover_ip">عنوان IP</string>
+    <string name="discover_port">المنفذ</string>
+    <string name="discover_service_type">نوع الخدمة</string>
+    <string name="discover_protocol">البروتوكول المعلن</string>
+    <string name="discover_time">وقت الاكتشاف</string>
+    <string name="discover_source">مصدر الاكتشاف</string>
+    <string name="discover_test_connection">اختبار الاتصال</string>
+    <string name="discover_save_printer">حفظ الطابعة</string>
+    <string name="discover_saved_badge">محفوظة</string>
+    <string name="discover_raw_unsupported_notice">تنبيه: خدمة PDL/RAW (منفذ 9100) لا تدعم الطباعة المباشرة لملفات PDF والصور في هذا التطبيق؛ استخدم IPP/IPPS أو خدمة طباعة Android.</string>
+    <string name="discover_note_banner">اكتشاف خدمة طباعة على الشبكة لا يعني أنها جاهزة أو تحتوي على ورق أو حبر.</string>
+
+    <!-- Saved Printers Screen -->
+    <string name="printers_title">الطابعات المحفوظة</string>
+    <string name="printers_add_manual">إضافة يدوية</string>
+    <string name="printers_discover">بحث تلقائي</string>
+    <string name="printers_empty_title">لا توجد طابعات محفوظة</string>
+    <string name="printers_empty_desc">ابحث عن الطابعات على الشبكة المحلية أو أضف طابعة يدويًا عبر عنوان IP. تبقى الطابعات محفوظة محليًا حتى عند عدم اتصالها.</string>
+    <string name="printers_default_badge">افتراضية</string>
+    <string name="printers_set_default">تعيين كافتراضية</string>
+    <string name="printers_retest">إعادة اختبار الاتصال</string>
+    <string name="printers_details">التفاصيل</string>
+    <string name="printers_delete_confirm_title">حذف الطابعة</string>
+    <string name="printers_delete_confirm_msg">هل تريد حذف الطابعة "%1$s" من القائمة المحفوظة؟</string>
+    <string name="printers_last_verified">آخر فحص: %1$s</string>
+    <string name="printers_never_tested">لم يتم اختبار الاتصال بعد</string>
+
+    <!-- Connection Statuses -->
+    <string name="conn_not_tested">لم يتم الاختبار</string>
+    <string name="conn_testing">جاري الاختبار...</string>
+    <string name="conn_service_verified">تم التحقق من خدمة الطباعة</string>
+    <string name="conn_host_only">تم الوصول للمضيف فقط (تعذر تأكيد خدمة الطباعة)</string>
+    <string name="conn_unreachable">تعذر الوصول</string>
+    <string name="conn_timeout">انتهت مهلة الاتصال</string>
+    <string name="conn_protocol_unsupported">البروتوكول غير مدعوم للطباعة المباشرة</string>
+    <string name="conn_auth_required">يتطلب مصادقة HTTP</string>
+
+    <!-- Add / Edit Printer Manually -->
+    <string name="add_printer_title">إضافة طابعة يدويًا</string>
+    <string name="edit_printer_title">تعديل بيانات الطابعة</string>
+    <string name="field_printer_name">اسم الطابعة *</string>
+    <string name="field_host">عنوان IP أو اسم المضيف *</string>
+    <string name="field_port">المنفذ *</string>
+    <string name="field_protocol">البروتوكول</string>
+    <string name="field_resource_path">مسار الخدمة (URI Path)</string>
+    <string name="field_manufacturer">الشركة المصنعة (اختياري)</string>
+    <string name="field_model">الموديل (اختياري)</string>
+    <string name="field_auth_username">اسم المستخدم للمصادقة (اختياري، لجلسة الاختبار)</string>
+    <string name="field_auth_password">كلمة المرور (اختياري، مشفرة محليًا إن حُفظت)</string>
+    <string name="test_connection_btn">اختبار الاتصال الفعلي</string>
+    <string name="save_printer_btn">حفظ الطابعة</string>
+    <string name="validation_name_required">يرجى إدخال اسم الطابعة</string>
+    <string name="validation_host_invalid">يرجى إدخال عنوان IP أو اسم مضيف صحيح</string>
+    <string name="validation_port_invalid">رقم المنفذ يجب أن يكون بين 1 و 65535</string>
+    <string name="raw_socket_warning">تحذير: منفذ RAW (9100) يُختبر للاتصال الشبكي فقط ولا يُستخدم لطباعة PDF أو الصور مباشرة لعدم وجود محول لغة طباعة معتمد.</string>
+    <string name="test_result_title">نتيجة الاختبار الفعلي</string>
+    <string name="test_step_host">1. الوصول إلى المضيف</string>
+    <string name="test_step_service">2. استجابة خدمة الطباعة</string>
+    <string name="test_step_ready">3. جاهزية مسار الطباعة</string>
+
+    <!-- Printer Details -->
+    <string name="printer_details_title">تفاصيل الطابعة</string>
+    <string name="printer_info_section">المعلومات الأساسية</string>
+    <string name="printer_network_section">الشبكة والبروتوكول</string>
+    <string name="printer_connection_section">حالة الاتصال الموثقة</string>
+    <string name="printer_capabilities_section">الإمكانات المستعلمة فعليًا من الطابعة</string>
+    <string name="printer_refresh_caps">استعلام الإمكانات من الطابعة (IPP)</string>
+    <string name="printer_no_caps_yet">لم يتم الحصول على إمكانات من الخدمة بعد. اضغط "استعلام الإمكانات" أثناء الاتصال بالشبكة المحلية لقراءة الخصائص الحقيقية.</string>
+    <string name="printer_added_date">تاريخ الإضافة</string>
+    <string name="printer_last_success">آخر اتصال ناجح</string>
+    <string name="printer_supported_formats">صيغ المستندات المدعومة</string>
+    <string name="printer_supported_media">أحجام الورق المدعومة</string>
+    <string name="printer_color_support">دعم الألوان</string>
+    <string name="printer_duplex_support">الطباعة على الوجهين</string>
+    <string name="printer_trays_support">أدراج الورق المعلنة</string>
+    <string name="printer_hardware_state">حالة الطابعة من الخدمة</string>
+    <string name="printer_markers">مستوى الحبر/المستلزمات (إن أفصحت الطابعة)</string>
+    <string name="printer_print_with_this">الطباعة على هذه الطابعة</string>
+
+    <!-- Print Settings -->
+    <string name="print_settings_title">إعدادات الطباعة</string>
+    <string name="settings_scope_global">الإعدادات الافتراضية العامة</string>
+    <string name="settings_scope_printer">إعدادات مخصصة للطابعة: %1$s</string>
+    <string name="setting_paper_size">حجم الورق</string>
+    <string name="setting_orientation">اتجاه الصفحة</string>
+    <string name="orientation_portrait">عمودي (Portrait)</string>
+    <string name="orientation_landscape">أفقي (Landscape)</string>
+    <string name="setting_color_mode">وضع الألوان</string>
+    <string name="color_color">ملون (Color)</string>
+    <string name="color_monochrome">تدرج رمادي / أبيض وأسود</string>
+    <string name="setting_copies">عدد النسخ</string>
+    <string name="setting_page_range">نطاق الصفحات</string>
+    <string name="range_all">جميع الصفحات</string>
+    <string name="range_single">صفحة واحدة</string>
+    <string name="range_custom">نطاق مخصص</string>
+    <string name="range_custom_hint">مثال: 1-3, 5</string>
+    <string name="range_invalid">نطاق الصفحات غير صالح أو يتجاوز عدد صفحات المستند (%1$d)</string>
+    <string name="setting_duplex">الطباعة على الوجهين</string>
+    <string name="duplex_none">إيقاف (وجه واحد)</string>
+    <string name="duplex_long_edge">قلب على الحافة الطويلة</string>
+    <string name="duplex_short_edge">قلب على الحافة القصيرة</string>
+    <string name="setting_tray">درج الورق</string>
+    <string name="tray_auto">تلقائي (حسب الخدمة)</string>
+    <string name="setting_quality">جودة الطباعة</string>
+    <string name="quality_draft">مسودة</string>
+    <string name="quality_normal">قياسية</string>
+    <string name="quality_high">عالية</string>
+    <string name="setting_reset_defaults">إعادة للافتراضي</string>
+    <string name="settings_path_difference_note">تنبيه: إعدادات مسار طباعة Android يديرها النظام وخدمة الطباعة المختارة وقد تختلف عن الخيارات المباشرة عبر IPP/IPPS.</string>
+    <string name="settings_verified_only_note">تظهر خيارات الأدراج والأحجام المخصصة فقط إذا أعلنت الطابعة دعمها فعليًا.</string>
+
+    <!-- Print Job Tracking -->
+    <string name="job_tracking_title">متابعة مهمة الطباعة</string>
+    <string name="job_status_created">تم إنشاء المهمة</string>
+    <string name="job_status_pending">في انتظار الإرسال</string>
+    <string name="job_status_sending">جاري الإرسال</string>
+    <string name="job_status_accepted">تم قبول المهمة من خدمة الطباعة</string>
+    <string name="job_status_processing">قيد المعالجة وفق المعلومات المتاحة</string>
+    <string name="job_status_completed">اكتملت وفق تأكيد الخدمة</string>
+    <string name="job_status_failed">فشلت</string>
+    <string name="job_status_cancelled">ألغيت</string>
+    <string name="job_status_unknown">تعذر تحديد الحالة النهائية</string>
+    <string name="job_honesty_accepted">تم تسليم المهمة إلى خدمة الطباعة وقبولها، ولكن هذا لا يؤكد بعد خروج الورق فعليًا.</string>
+    <string name="job_honesty_completed">أفادت خدمة الطباعة باكتمال المهمة برمجيًا. قد يختلف الخروج الفيزيائي للورق في حال نفاد الورق أو التوقف على الجهاز.</string>
+    <string name="job_honesty_unknown">لم تقدم خدمة الطباعة تأكيدًا نهائيًا متاحًا للاستعلام.</string>
+    <string name="job_refresh_status">تحديث الحالة من الخدمة</string>
+    <string name="job_cancel_btn">إلغاء المهمة</string>
+    <string name="job_external_id">معرف المهمة لدى الخدمة</string>
+    <string name="job_error_details">تفاصيل الخطأ</string>
+
+    <!-- Print History -->
+    <string name="history_title">سجل الطباعة</string>
+    <string name="history_search_hint">ابحث باسم الملف...</string>
+    <string name="history_filter_status">الحالة</string>
+    <string name="history_filter_printer">الطابعة</string>
+    <string name="history_filter_date">الفترة</string>
+    <string name="date_all">كل الأوقات</string>
+    <string name="date_today">اليوم</string>
+    <string name="date_7_days">آخر 7 أيام</string>
+    <string name="date_30_days">آخر 30 يومًا</string>
+    <string name="history_empty">لا توجد سجلات طباعة مطابقة</string>
+    <string name="history_clear_all">مسح السجل</string>
+    <string name="history_clear_confirm_title">مسح سجل الطباعة بالكامل</string>
+    <string name="history_clear_confirm_msg">سيتم حذف جميع سجلات مهام الطباعة المحفوظة نهائيًا. لا يؤثر ذلك على ملفاتك الأصلية أو الطابعات المحفوظة.</string>
+    <string name="history_delete_item_msg">هل تريد حذف سجل هذه المهمة؟</string>
+    <string name="history_job_details">تفاصيل العملية</string>
+
+    <!-- General Settings -->
+    <string name="settings_title">الإعدادات العامة</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="lang_arabic">العربية (الافتراضية - RTL)</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="settings_theme">المظهر المرئي</string>
+    <string name="theme_system">تلقائي (حسب النظام)</string>
+    <string name="theme_light">الوضع الفاتح</string>
+    <string name="theme_dark">الوضع الداكن</string>
+    <string name="settings_print_defaults">إعدادات الطباعة الافتراضية</string>
+    <string name="settings_storage_backup">التخزين والنسخ الاحتياطي المحلي</string>
+    <string name="settings_help_diagnostics">المساعدة وتشخيص المشكلات</string>
+    <string name="settings_about">حول التطبيق</string>
+
+    <!-- Storage & Local Backup -->
+    <string name="storage_title">التخزين والنسخ الاحتياطي المحلي</string>
+    <string name="storage_usage_section">استخدام التخزين المحلي</string>
+    <string name="storage_temp_cache">حجم الملفات المؤقتة</string>
+    <string name="storage_db_size">حجم قاعدة البيانات</string>
+    <string name="storage_clear_cache">تنظيف الملفات المؤقتة</string>
+    <string name="storage_clear_logs">مسح سجلات التشخيص</string>
+    <string name="storage_backup_section">النسخ الاحتياطي والاستعادة المحلية (JSON)</string>
+    <string name="storage_backup_desc">صدّر قائمة الطابعات وإعدادات التطبيق وسجل العمليات إلى ملف JSON محلي على جهازك دون إرسال أي مستندات أو كلمات مرور.</string>
+    <string name="storage_export_btn">تصدير نسخة احتياطية</string>
+    <string name="storage_restore_btn">استعادة نسخة احتياطية</string>
+    <string name="storage_export_success">تم تصدير النسخة الاحتياطية بنجاح</string>
+    <string name="storage_restore_success">تمت استعادة البيانات (%1$d طابعة، %2$d مهمة)</string>
+    <string name="storage_cache_cleared">تم تنظيف الملفات المؤقتة</string>
+
+    <!-- About App -->
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_version">الإصدار 1.0</string>
+    <string name="about_privacy_title">الخصوصية والعمل دون إنترنت</string>
+    <string name="about_privacy_body">يعمل تطبيق مكتبة ياسين محليًا بالكامل. لا يتم رفع أي مستندات أو صور أو سجلات إلى خوادم خارجية، ولا يتطلب إنشاء حساب أو تسجيل دخول.</string>
+    <string name="about_protocols_title">مسارات الطباعة المدعومة</string>
+    <string name="about_protocols_supported">• إطار طباعة Android الأصلي (PrintManager): مدعوم بالكامل للـ PDF والصور عبر خدمات الطباعة المثبتة.\n• الطباعة الشبكية المباشرة IPP (1.1 / 2.0) و IPPS: مدعومة فعليًا مع فحص التوافق والتحقق من شهادات TLS.</string>
+    <string name="about_protocols_unsupported">• منفذ RAW Socket (9100): غير معتمد لطباعة PDF والصور مباشرة في هذا الإصدار لأنه يتطلب تحويل PDL خاص بكل طابعة؛ يُختبر للاتصال فقط.</string>
+
+    <!-- Help & Diagnostics -->
+    <string name="diagnostics_title">المساعدة وتشخيص المشكلات</string>
+    <string name="diagnostics_live_checks">فحوصات النظام الحية</string>
+    <string name="diagnostics_utax_title">دليل التوافق: UTAX TA 2506ci</string>
+    <string name="diagnostics_utax_body">• تأكد من اتصال الهاتف والطابعة بنفس شبكة Wi-Fi / LAN.\n• تدعم طابعات UTAX / Kyocera عادةً الإعلان عبر _ipp._tcp و _ipps._tcp على المنفذ 631 بمسار /ipp/print، كما تعمل عبر خدمة طباعة Kyocera أو Default Print Service أو Mopria.\n• لا يفترض التطبيق دعم A5 أو الوجهين أو الأدراج مسبقًا؛ استخدم زر "استعلام الإمكانات (IPP)" في تفاصيل الطابعة لقراءة ما تعلنه الطابعة فعليًا.</string>
+    <string name="diagnostics_logs_title">سجل التشخيص الفني (%1$d)</string>
+    <string name="diagnostics_export_logs">تصدير تقرير التشخيص</string>
+    <string name="diagnostics_no_logs">لا توجد سجلات تشخيصية مسجلة حاليًا.</string>
+
+    <!-- Errors -->
+    <string name="err_file_access">تعذر الوصول إلى الملف. قد يكون تم نقله أو حذفه أو سُحبت صلاحية الوصول.</string>
+    <string name="err_unsupported_format">صيغة الملف غير مدعومة. الصيغ المدعومة هي PDF, JPG, JPEG, PNG, WEBP.</string>
+    <string name="err_file_corrupt">الملف تالف أو غير صالح للقراءة.</string>
+    <string name="err_load_doc">فشل تحميل المستند.</string>
+    <string name="err_preview_failed">تعذر عرض المعاينة.</string>
+    <string name="err_no_printers_found">لا توجد طابعات مكتشفة.</string>
+    <string name="err_nsd_failed">تعذر اكتشاف خدمات الشبكة.</string>
+    <string name="err_printer_connect">فشل الاتصال بالطابعة.</string>
+    <string name="err_timeout">انتهت مهلة الاتصال.</string>
+    <string name="err_protocol_unsupported">البروتوكول غير مدعوم.</string>
+    <string name="err_format_rejected">تنسيق المستند غير مقبول من الطابعة.</string>
+    <string name="err_print_service_missing">خدمة الطباعة غير متوفرة أو غير مثبتة على النظام.</string>
+    <string name="err_send_job">فشل إرسال المهمة.</string>
+    <string name="err_user_cancelled">ألغى المستخدم المهمة.</string>
+    <string name="err_unknown_status">تعذر معرفة الحالة النهائية للمهمة.</string>
+    <string name="err_save_data">تعذر حفظ البيانات محليًا.</string>
+    <string name="err_insufficient_storage">مساحة التخزين غير كافية.</string>
+</resources>

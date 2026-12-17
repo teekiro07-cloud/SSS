@@ -1,0 +1,6 @@
+{
+  "name": "مكتبة ياسين",
+  "description": "تطبيق Android أصلي للطباعة وإدارة الطابعات المحلية والشبكية عبر Android Print Framework وIPP/IPPS - Yaseen Library Print",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,57 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Editorial Print Studio Palette — Light
+val StudioPaperBg = Color(0xFFF8F7F4)
+val StudioSurface = Color(0xFFFFFFFF)
+val StudioSurfaceVariant = Color(0xFFEFEDE7)
+val StudioPrimary = Color(0xFF1A365D)
+val StudioOnPrimary = Color(0xFFFFFFFF)
+val StudioPrimaryContainer = Color(0xFFDCE6F4)
+val StudioOnPrimaryContainer = Color(0xFF0E2340)
+val StudioSecondary = Color(0xFFB45309)
+val StudioOnSecondary = Color(0xFFFFFFFF)
+val StudioSecondaryContainer = Color(0xFFFDE8D1)
+val StudioOnSecondaryContainer = Color(0xFF4A2002)
+val StudioTertiary = Color(0xFF0F766E)
+val StudioOnTertiary = Color(0xFFFFFFFF)
+val StudioOnSurface = Color(0xFF0F172A)
+val StudioOnSurfaceVariant = Color(0xFF475569)
+val StudioOutline = Color(0xFFD8D5CC)
+
+// Editorial Print Studio Palette — Dark
+val DarkInkBg = Color(0xFF0F1419)
+val DarkInkSurface = Color(0xFF18202A)
+val DarkInkSurfaceVariant = Color(0xFF222C38)
+val DarkPrimary = Color(0xFF7CC4FA)
+val DarkOnPrimary = Color(0xFF06263E)
+val DarkPrimaryContainer = Color(0xFF1A3B5C)
+val DarkOnPrimaryContainer = Color(0xFFD6ECFF)
+val DarkSecondary = Color(0xFFF59E0B)
+val DarkOnSecondary = Color(0xFF3A2200)
+val DarkSecondaryContainer = Color(0xFF543305)
+val DarkOnSecondaryContainer = Color(0xFFFFDFA6)
+val DarkTertiary = Color(0xFF5EEAD4)
+val DarkOnSurface = Color(0xFFF1F5F9)
+val DarkOnSurfaceVariant = Color(0xFF94A3B8)
+val DarkOutline = Color(0xFF334155)
+
+// Semantic Status Colors
+val StatusSuccessLight = Color(0xFF15803D)
+val StatusSuccessBgLight = Color(0xFFDCFCE7)
+val StatusInfoLight = Color(0xFF0369A1)
+val StatusInfoBgLight = Color(0xFFE0F2FE)
+val StatusWarnLight = Color(0xFFB45309)
+val StatusWarnBgLight = Color(0xFFFEF3C7)
+val StatusErrorLight = Color(0xFFB91C1C)
+val StatusErrorBgLight = Color(0xFFFEE2E2)
+
+val StatusSuccessDark = Color(0xFF4ADE80)
+val StatusSuccessBgDark = Color(0xFF143321)
+val StatusInfoDark = Color(0xFF38BDF8)
+val StatusInfoBgDark = Color(0xFF0E2A3D)
+val StatusWarnDark = Color(0xFFFBBF24)
+val StatusWarnBgDark = Color(0xFF3A280A)
+val StatusErrorDark = Color(0xFFF87171)
+val StatusErrorBgDark = Color(0xFF3B1515)
